@@ -19,24 +19,74 @@
     <main>
       <!-- ************************************************ カールセル開始 -->
       <!-- carouselクラスとslideクラスを適用します -->
-      <div id="myCarousel" class="carousel slide" data-bs-ride="carousel">
-        <!-- <div class="carousel-inner"> -->
+      <div id="myCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <!-- <div class="carousel-indicators"> -->
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+
         <div class="carousel-inner">
-          <!-- <div class="carousel-item active"> -->
+          <!-- カルーセル１枚目にはactiveクラスを設定 -->
           <div class="carousel-item active">
+            
+            <!-- カルーセル　背景画像 -->
             <img src="img/top_1.jpg" alt="サンプル画像1">
             <div class="container">
-              <!-- <div class="carousel-caption"> -->
               <div class="carousel-caption">
-                <h1>Example headline.</h1>
-                <p>Cras justo odio, dapibus ac facilisis in, egestas eget quam. Donec id elit non mi porta gravida at eget
+              <!-- カルーセル内　タイトル文字 -->
+              <h1>Example headline.</h1>
+              <!-- カルーセル内テキスト -->
+              <p>Cras justo odio, dapibus ac facilisis in, egestas eget quam. Donec id elit non mi porta gravida at eget
                   metus. Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
-                <!-- <p><a class="btn btn-lg btn-primary" href="#" role="button">Sign up today</a></p> -->
-                <p><a class="btn btn-lg btn-primary" href="#" role="button">Sign up today</a></p>
+              <p><a class="btn btn-lg btn-primary" href="#" role="button">Sign up today</a></p>
               </div>
             </div>
           </div>
+          
+            <!-- カルーセル　２枚目 -->
+            <div class="carousel-item">
+              <img src="img/top_2.jpg" alt="サンプル画像2">
+              <div class="container">
+                <!-- カルーセル内　タイトル文字 -->
+                <div class="carousel-caption">
+                <h1>Second slide label</h1>
+                <!-- カルーセル内テキスト -->
+                <p>Cras justo odio, dapibus ac facilisis in, egestas eget quam. Donec id elit non mi porta gravida at eget
+                  metus. Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
+                <p><a class="btn btn-lg btn-primary" href="#" role="button">Sign up today</a></p>
+                </div>
+               </div>
+            </div>
+
+             <!-- カルーセル　3枚目 -->
+            <div class="carousel-item">
+              <img src="img/top_3.jpg" alt="サンプル画像3">
+              <div class="container">
+                <!-- カルーセル内　タイトル文字 -->
+                <div class="carousel-caption">
+                <h1>Third slide label</h1>
+                <!-- カルーセル内テキスト -->
+                <p>Cras justo odio, dapibus ac facilisis in, egestas eget quam. Donec id elit non mi porta gravida at eget
+                  metus. Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
+                <p><a class="btn btn-lg btn-primary" href="#" role="button">Sign up today</a></p>
+                </div>
+              </div>
+            </div>
+
         </div>
+        <!-- カルーセル　左ボタン -->
+         <a class="carousel-control-prev" href="#myCarousel" role="button" data-bs-slide="prev">
+         <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </a>
+
+        <!-- カルーセル　右ボタン -->
+         <a class="carousel-control-next" href="#myCarousel" role="button" data-bs-slide="next">
+         <span class="carousel-control-next-icon" aria-hidden="true"></span>
+         <span class="visually-hidden">Next</span>
+         </a>
       </div>
       <!-- ************************************************ カールセル終了 -->
       <!-- <div class="container marketing"> -->
